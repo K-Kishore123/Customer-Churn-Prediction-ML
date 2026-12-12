@@ -1,0 +1,1 @@
+Place the IBM Telco Customer Churn CSV here. Expected target column: `Churn` with Yes/No labels. Document source and license; do not commit private or restricted customer data.
